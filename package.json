@@ -1,0 +1,12 @@
+{
+  "name": "anime-calculator-node",
+  "version": "1.0.0",
+  "description": "Anime-style Node.js CLI calculator",
+  "main": "calculator.js",
+  "scripts": {
+    "start": "node calculator.js"
+  },
+  "dependencies": {
+    "colors": "^1.5.0"
+  }
+}
